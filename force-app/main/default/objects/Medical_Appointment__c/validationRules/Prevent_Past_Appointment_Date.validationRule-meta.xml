@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Past_Appointment_Date</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  OR(ISNEW(), ISCHANGED(Appointment_Date_Time__c)),
+  Appointment_Date_Time__c &lt; NOW()
+)</errorConditionFormula>
+    <errorDisplayField>Appointment_Date_Time__c</errorDisplayField>
+    <errorMessage>Appointment date and time cannot be in the past.</errorMessage>
+</ValidationRule>
