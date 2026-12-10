@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Close_time_rule</fullName>
+    <active>true</active>
+    <errorConditionFormula>Close_Time__c &lt;= Open_Time__c</errorConditionFormula>
+    <errorDisplayField>Close_Time__c</errorDisplayField>
+    <errorMessage>Close time must be later than open time.</errorMessage>
+</ValidationRule>

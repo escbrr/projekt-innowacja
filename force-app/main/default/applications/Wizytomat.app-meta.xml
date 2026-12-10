@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
     <brand>
         <headerColor>#00897B</headerColor>
@@ -10,9 +10,12 @@
     <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
     <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
     <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
     <label>Wizytomat</label>
     <navType>Standard</navType>
     <tabs>standard-home</tabs>
+    <tabs>Medical_Facility__c</tabs>
+    <tabs>Person__c</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>Wizytomat_UtilityBar</utilityBar>
 </CustomApplication>
