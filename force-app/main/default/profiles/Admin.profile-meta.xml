@@ -663,6 +663,9 @@
     <layoutAssignments>
         <layout>Medical_Insurance__c-Medical Insurance Layout</layout>
     </layoutAssignments>
+    <layoutAssignments>
+        <layout>Prescription__c-Prescription Layout</layout>
+    </layoutAssignments>
     <objectPermissions>
         <allowCreate>true</allowCreate>
         <allowDelete>true</allowDelete>
@@ -1538,6 +1541,16 @@
     <fieldPermissions>
         <editable>true</editable>
         <field>Prescription_Item__c.Quantity__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Prescription__c.Doctor__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Prescription__c.Patient__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
