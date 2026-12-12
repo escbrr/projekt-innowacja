@@ -665,6 +665,9 @@
     <layoutAssignments>
         <layout>Medical_Insurance__c-Medical Insurance Layout</layout>
     </layoutAssignments>
+    <layoutAssignments>
+        <layout>Medical_Appointment__c-Medical Appointment Layout</layout>
+    </layoutAssignments>
     <objectPermissions>
         <allowCreate>true</allowCreate>
         <allowDelete>true</allowDelete>
@@ -768,6 +771,10 @@
     </tabVisibilities>
     <tabVisibilities>
         <tab>Medical_Insurance__c</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
+    <tabVisibilities>
+        <tab>Medical_Appointment__c</tab>
         <visibility>DefaultOn</visibility>
     </tabVisibilities>
     <userLicense>Salesforce</userLicense>
