@@ -623,11 +623,13 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Medical_Appointment__c.Duration_Minutes__c</field>
         <field>Medical_Insurance__c.Coverage_Limit__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Medical_Appointment__c.Reason_for_Visit__c</field>
         <field>Medical_Insurance__c.Expiration_Date__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -662,6 +664,9 @@
     </layoutAssignments>
     <layoutAssignments>
         <layout>Medical_Insurance__c-Medical Insurance Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Medical_Appointment__c-Medical Appointment Layout</layout>
     </layoutAssignments>
     <objectPermissions>
         <allowCreate>true</allowCreate>
@@ -732,6 +737,7 @@
         <allowEdit>true</allowEdit>
         <allowRead>true</allowRead>
         <modifyAllRecords>true</modifyAllRecords>
+        <object>Medical_Appointment__c</object>
         <object>Medical_Insurance__c</object>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
@@ -765,6 +771,10 @@
     </tabVisibilities>
     <tabVisibilities>
         <tab>Medical_Insurance__c</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
+    <tabVisibilities>
+        <tab>Medical_Appointment__c</tab>
         <visibility>DefaultOn</visibility>
     </tabVisibilities>
     <userLicense>Salesforce</userLicense>

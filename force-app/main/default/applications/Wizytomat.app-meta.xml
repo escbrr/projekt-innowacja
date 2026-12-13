@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
     <brand>
         <headerColor>#00897B</headerColor>
@@ -13,6 +13,7 @@
     <label>Wizytomat</label>
     <navType>Standard</navType>
     <tabs>standard-home</tabs>
+    <tabs>Medical_Appointment__c</tabs>
     <tabs>Medical_Insurance__c</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>Wizytomat_UtilityBar</utilityBar>
