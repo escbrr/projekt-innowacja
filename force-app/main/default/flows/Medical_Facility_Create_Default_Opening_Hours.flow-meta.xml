@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
     <apiVersion>68.0</apiVersion>
-    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
     <assignments>
         <name>Build_Opening_Hour_Record</name>
         <label>Build Opening Hour Record</label>
@@ -104,11 +103,6 @@
             <targetReference>Loop_Through_Days</targetReference>
         </connector>
     </assignments>
-    <ends>
-        <name>END_ELEMENT_1</name>
-        <locationX>0</locationX>
-        <locationY>0</locationY>
-    </ends>
     <environments>Default</environments>
     <formulas>
         <name>closeTimeDefault</name>
@@ -160,9 +154,6 @@
         <label>Create Opening Hours</label>
         <locationX>0</locationX>
         <locationY>0</locationY>
-        <connector>
-            <targetReference>END_ELEMENT_1</targetReference>
-        </connector>
         <inputReference>openingHoursToCreate</inputReference>
     </recordCreates>
     <start>
