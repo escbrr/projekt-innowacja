@@ -4,5 +4,5 @@
     <active>true</active>
     <errorConditionFormula>Expiration_Date__c &lt; Issue_Date__c</errorConditionFormula>
     <errorDisplayField>Expiration_Date__c</errorDisplayField>
-    <errorMessage>Data ważności recepty nie może być wcześniejsza niż data jej wystawienia.</errorMessage>
+    <errorMessage>Expiration Date cannot be earlier than Issue Date.</errorMessage>
 </ValidationRule>

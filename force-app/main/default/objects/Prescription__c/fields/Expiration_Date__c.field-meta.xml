@@ -2,6 +2,7 @@
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Expiration_Date__c</fullName>
     <defaultValue>TODAY() + 30</defaultValue>
+    <externalId>false</externalId>
     <label>Expiration Date</label>
     <required>true</required>
     <trackTrending>false</trackTrending>
