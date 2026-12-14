@@ -10,10 +10,12 @@
     <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
     <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
     <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
     <label>Wizytomat</label>
     <navType>Standard</navType>
     <tabs>standard-home</tabs>
     <tabs>Medical_Appointment__c</tabs>
+    <tabs>Prescription__c</tabs>
     <tabs>Medical_Insurance__c</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>Wizytomat_UtilityBar</utilityBar>
