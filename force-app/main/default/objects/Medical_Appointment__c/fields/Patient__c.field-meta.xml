@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Patient__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <externalId>false</externalId>
+    <label>Patient</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>He/She is not a patient.</errorMessage>
+        <filterItems>
+            <field>Person__c.RecordType.Name</field>
+            <operation>equals</operation>
+            <value>Patient</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Person__c</referenceTo>
+    <relationshipLabel>Patient Appointments</relationshipLabel>
+    <relationshipName>Patient_Appointments</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>
