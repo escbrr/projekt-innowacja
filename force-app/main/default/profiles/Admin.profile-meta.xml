@@ -628,6 +628,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Medical_Appointment__c.Patient__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>Medical_Appointment__c.Reason_for_Visit__c</field>
         <readable>true</readable>
     </fieldPermissions>

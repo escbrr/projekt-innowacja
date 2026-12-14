@@ -83,6 +83,10 @@
     </relatedLists>
     <relatedLists>
         <fields>NAME</fields>
+        <relatedList>Medical_Appointment__c.Patient__c</relatedList>
+    </relatedLists>
+    <relatedLists>
+        <fields>NAME</fields>
         <fields>Doctor__c</fields>
         <fields>Issue_Date__c</fields>
         <fields>Expiration_Date__c</fields>
