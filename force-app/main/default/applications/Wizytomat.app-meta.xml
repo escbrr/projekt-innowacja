@@ -14,6 +14,8 @@
     <label>Wizytomat</label>
     <navType>Standard</navType>
     <tabs>standard-home</tabs>
+    <tabs>Medical_Facility__c</tabs>
+    <tabs>Person__c</tabs>
     <tabs>Medical_Appointment__c</tabs>
     <tabs>Prescription__c</tabs>
     <tabs>Medical_Insurance__c</tabs>
