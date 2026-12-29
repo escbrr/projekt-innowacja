@@ -628,6 +628,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Medical_Appointment__c.Medical_Facility__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>Medical_Appointment__c.Patient__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -799,7 +804,7 @@
         <object>Person__c</object>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
-<objectPermissions>
+    <objectPermissions>
         <allowCreate>true</allowCreate>
         <allowDelete>true</allowDelete>
         <allowEdit>true</allowEdit>
@@ -817,7 +822,7 @@
         <object>Medical_Insurance__c</object>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
-<objectPermissions>
+    <objectPermissions>
         <allowCreate>true</allowCreate>
         <allowDelete>true</allowDelete>
         <allowEdit>true</allowEdit>
@@ -1282,7 +1287,7 @@
     <userPermissions>
         <enabled>true</enabled>
         <name>ManageContentProperties</name>
-    </userPermissions>
+        </userPermissions>
     <userPermissions>
         <enabled>true</enabled>
         <name>ManageContentTypes</name>
