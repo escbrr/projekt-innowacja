@@ -673,6 +673,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Prescription__c.Medical_Appointment__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>Prescription__c.Notes__c</field>
         <readable>true</readable>
     </fieldPermissions>

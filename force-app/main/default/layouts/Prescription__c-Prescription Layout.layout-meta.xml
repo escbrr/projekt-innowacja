@@ -37,6 +37,10 @@
                 <behavior>Required</behavior>
                 <field>Doctor__c</field>
             </layoutItems>
+            <layoutItems>
+                <behavior>Edit</behavior>
+                <field>Medical_Appointment__c</field>
+            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>
